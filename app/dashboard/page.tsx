@@ -1,12 +1,9 @@
-"use client";
-
-import Header from '../components/Header';
-
 export default function Dashboard() {
   return (
-    <div className="w-full min-h-screen pt-20">
-      <Header></Header>
-      <h1 className="text-black">Este es el Dashboard</h1>
+    <div className="w-full min-h-screen">
+      <h1 className="text-[#0A0903] text-3xl font-bold">
+        Este es el Dashboard
+      </h1>
     </div>
   );
 }
